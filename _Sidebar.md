@@ -1,0 +1,1 @@
+APACGAMONDE; All Rights Reserved
